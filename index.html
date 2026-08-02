@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kierulf F. Dontogan</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+/* Navigation */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,.55);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+nav h2{
+color:#f7d354;
+letter-spacing:2px;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#f7d354;
+}
+
+/* Hero */
+
+.hero{
+
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+url("CP.jpg");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+}
+
+.hero-content h1{
+
+font-size:70px;
+color:#f7d354;
+text-transform:uppercase;
+margin-bottom:15px;
+
+}
+
+.hero-content h2{
+
+font-size:28px;
+margin-bottom:15px;
+
+}
+
+.hero-content p{
+
+font-size:20px;
+color:#ddd;
+margin-bottom:30px;
+
+}
+
+.fb-btn{
+
+display:inline-block;
+padding:14px 30px;
+background:#1877f2;
+border-radius:50px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+
+}
+
+.fb-btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+/* About */
+
+.about{
+
+padding:100px 8%;
+background:#181818;
+
+}
+
+.section-title{
+
+text-align:center;
+font-size:45px;
+color:#f7d354;
+margin-bottom:50px;
+
+}
+
+.container{
+
+display:flex;
+align-items:center;
+gap:50px;
+flex-wrap:wrap;
+
+}
+
+.profile{
+
+flex:1;
+text-align:center;
+
+}
+
+.profile img{
+
+width:500px;
+max-width:100%;
+border-radius:30px;
+border:5px solid #f7d354;
+box-shadow:0 15px 30px rgba(0,0,0,.6);
+
+}
+
+.info{
+
+flex:2;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+padding:35px;
+border-radius:20px;
+line-height:1.9;
+font-size:18px;
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+
+}
+
+.highlight{
+
+color:#f7d354;
+font-weight:bold;
+
+}
+
+footer{
+
+padding:35px;
+text-align:center;
+background:#111;
+
+}
+
+footer h3{
+
+color:#f7d354;
+
+}
+
+@media(max-width:900px){
+
+.hero-content h1{
+
+font-size:45px;
+
+}
+
+.container{
+
+flex-direction:column;
+
+}
+
+}
+
+</style>
+</head>
+<body>
+<nav>
+<h2>KFD</h2>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="hobbies.html">My Hobbies</a></li><li><a href="music.html">My Music Taste</a></li></ul>
+</nav>
+<section class="hero">
+<div class="hero-content">
+<h1>Kierulf F. Dontogan</h1>
+<h2>19 Years Old</h2>
+<p>Proud Cordilleran • Future Criminologist</p>
+<a class="fb-btn" href="https://www.facebook.com/profile.php?id=61588169035181#" target="_blank">
+
+FB - Kierulf FD
+
+</a>
+</div>
+</section>
+<section class="about">
+<h1 class="section-title">
+
+About Me
+
+</h1>
+<div class="container">
+<div class="profile">
+<img alt="Kierulf" src="Don.jpg"/>
+</div>
+<div class="info">
+<div class="card">
+<p>
+
+Hi! I'm <span class="highlight">Kierulf F. Dontogan</span>, a 19-year-old Bachelor of Science in Criminology student at the <span class="highlight">University of the Cordilleras.</span> I am passionate about learning, challenging myself, and building the skills and discipline needed to achieve my goals in life.
+
+<br/><br/>
+
+Growing up with the spirit of the Cordilleras has taught me the importance of resilience, respect, humility, and perseverance. Like the mountains that surround our home, I believe every challenge is an opportunity to become stronger.
+
+<br/><br/>
+
+During my free time, I enjoy playing billiards, basketball, volleyball, riding motorcycles, and driving my pickup truck. These hobbies allow me to stay active, explore new places, enjoy life's adventures, and create unforgettable memories with the people around me.
+
+<br/><br/>
+
+As a future criminology professional, I strive to become disciplined, responsible, and committed to serving others while proudly representing the culture and strength of the Cordilleran people.
+
+</p>
+</div>
+</div>
+</div>
+</section>
+<section class="about" id="music-preview"><h1 class="section-title">My Music Taste</h1><div class="card"><p>Music inspires me every day. Click below to explore my favorite Country and Igorot songs.</p><br/><a class="fb-btn" href="music.html">🎵 Explore My Music Taste</a></div></section>
+<section class="about" id="education">
+<h1 class="section-title">Educational Background</h1>
+<div class="card">
+<h2>2019 – 2023</h2>
+<p>🏫 <b>Saint Louis High School of Balatoc</b><br/>Junior High School<br/>• Completed Junior High School and developed academic knowledge, discipline, and leadership skills.</p><br/>
+<h2>2023 – 2025</h2>
+<p>🎓 <b>University of the Cordilleras</b><br/>Senior High School<br/>• Completed Senior High School while building communication, critical thinking, and teamwork skills.</p><br/>
+<h2>2025 – Present (Age 19)</h2>
+<p>👮 <b>University of the Cordilleras</b><br/>Bachelor of Science in Criminology<br/>• Currently pursuing a Bachelor of Science in Criminology, gaining knowledge in criminal law, criminology, investigation, public safety, and law enforcement while preparing for a future career in the criminal justice system.</p>
+</div></section>
+<footer>
+<h3>ᱠ Cordilleran Pride ᱠ</h3>
+<p>
+Strong like the mountains. Humble in every journey.
+</p>
+</footer>
+</body>
+</html>

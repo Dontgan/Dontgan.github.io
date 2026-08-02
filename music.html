@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Music Taste | Kierulf F. Dontogan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:
+linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,.85)),
+url("CP.jpg");
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+
+color:white;
+
+}
+
+/* Navigation */
+
+nav{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 8%;
+
+background:rgba(0,0,0,.60);
+backdrop-filter:blur(12px);
+
+z-index:999;
+
+}
+
+.logo{
+
+font-size:28px;
+font-weight:700;
+color:#FFD700;
+letter-spacing:2px;
+
+}
+
+nav ul{
+
+display:flex;
+list-style:none;
+gap:25px;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.35s;
+
+}
+
+nav ul li a:hover{
+
+color:#FFD700;
+
+}
+
+.home-btn{
+
+padding:10px 25px;
+background:#FFD700;
+color:black;
+text-decoration:none;
+border-radius:40px;
+font-weight:bold;
+transition:.4s;
+
+}
+
+.home-btn:hover{
+
+transform:translateY(-4px);
+
+}
+
+/* Hero */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+padding:0 8%;
+
+}
+
+.hero h1{
+
+font-size:70px;
+color:#FFD700;
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:22px;
+line-height:1.8;
+max-width:900px;
+margin:auto;
+
+}
+
+/* Sections */
+
+section{
+
+padding:100px 8%;
+
+}
+
+.title{
+
+text-align:center;
+font-size:48px;
+color:#FFD700;
+margin-bottom:60px;
+
+}
+
+/* Glass Card */
+
+.card{
+
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+
+padding:40px;
+
+border-radius:25px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.45);
+
+}
+
+/* Gallery */
+
+.gallery{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:25px;
+
+}
+
+.gallery img{
+
+width:100%;
+height:340px;
+
+object-fit:cover;
+
+border-radius:18px;
+
+cursor:pointer;
+
+transition:.45s;
+
+}
+
+.gallery img:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 30px rgba(255,215,0,.55);
+
+}
+
+/* Modal */
+
+.modal{
+
+display:none;
+
+position:fixed;
+
+left:0;
+top:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.95);
+
+justify-content:center;
+align-items:center;
+
+z-index:99999;
+
+}
+
+.modal img{
+
+max-width:90%;
+max-height:90%;
+
+border-radius:20px;
+
+animation:zoom .3s ease;
+
+}
+
+.close{
+
+position:absolute;
+
+top:30px;
+right:45px;
+
+font-size:45px;
+
+cursor:pointer;
+
+}
+
+@keyframes zoom{
+
+from{
+
+transform:scale(.5);
+
+}
+
+to{
+
+transform:scale(1);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.title{
+
+font-size:34px;
+
+}
+
+.gallery img{
+
+height:240px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+KFD
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="#gallery">Gallery</a></li>
+
+<li><a href="#music">My Music Taste</a></li>
+
+<li><a href="#country">Country Songs</a></li>
+
+<li><a href="#igorot">Igorot Songs</a></li>
+
+</ul>
+
+<a href="index.html" class="home-btn">
+
+⬅ Home
+
+</a>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<h1>
+
+🎵 MY MUSIC TASTE
+
+</h1>
+
+<p>
+
+Music has always been an important part of my life. It helps me relax, express my emotions, and reminds me of the people, culture, and experiences that shape who I am.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- IMAGE GALLERY -->
+
+<section id="gallery">
+
+<h1 class="title">
+
+Favorite Music Collection
+
+</h1>
+
+<div class="card">
+
+<div class="gallery">
+
+<img src="C1.jpg"
+alt="Country Music 1"
+onclick="openModal(this.src)">
+
+<img src="C2.jpg"
+alt="Country Music 2"
+onclick="openModal(this.src)">
+
+<img src="C3.jpg"
+alt="Country Music 3"
+onclick="openModal(this.src)">
+
+</div>
+
+</div>
+
+</section>
+<!-- ===================================================== -->
+<!-- MY MUSIC TASTE -->
+<!-- ===================================================== -->
+
+<section id="music">
+
+<h1 class="title">
+
+🎶 My Music Taste
+
+</h1>
+
+<div class="card">
+
+<p style="font-size:19px; line-height:2; text-align:justify;">
+
+Music has always been a meaningful part of my life because it helps me express my emotions, relax, and stay connected to my roots. Among the many genres of music, I enjoy listening to <b style="color:#FFD700;">Country Songs</b> and <b style="color:#FFD700;">Igorot Songs</b> the most because they each have a special meaning to me.
+
+<br><br>
+
+I love country songs because of their heartfelt lyrics, beautiful melodies, and meaningful stories about life, love, family, and perseverance. They remind me to stay humble, appreciate simple moments, and never give up despite life's challenges.
+
+<br><br>
+
+I also love Igorot songs because they reflect my culture, traditions, and identity. Their melodies and messages make me feel proud of my heritage and strengthen my connection to the values and customs of the Igorot people. Listening to these songs reminds me of the importance of respecting my culture, my community, and the generations who came before me.
+
+<br><br>
+
+For me, both Country and Igorot songs are more than just music—they inspire me, bring me peace, and remind me of who I am and where I come from.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- COUNTRY SONGS -->
+<!-- ===================================================== -->
+
+<section id="country">
+
+<h1 class="title">
+
+🤠 Why I Love Country Songs
+
+</h1>
+
+<div class="card">
+
+<h2 style="color:#FFD700; margin-bottom:20px;">
+
+Country Music Inspires Me
+
+</h2>
+
+<p style="font-size:18px; line-height:2; text-align:justify;">
+
+Country music has a unique way of telling stories that are easy to relate to. Every song carries powerful emotions about life, family, love, friendship, hard work, and overcoming challenges. The meaningful lyrics remind me to stay humble, appreciate every blessing, and never lose hope even during difficult times.
+
+<br><br>
+
+The calm melodies and heartfelt voices of country artists give me peace whenever I feel stressed or overwhelmed. Listening to country music motivates me to keep moving forward while staying true to my values and the people who matter most in my life.
+
+</p>
+
+<h3 style="color:#FFD700; margin-top:30px; margin-bottom:15px;">
+
+Reasons Why I Love Country Songs
+
+</h3>
+
+<ul style="line-height:2; font-size:18px; padding-left:25px;">
+
+<li>🎵 Heartfelt and meaningful lyrics.</li>
+
+<li>🎵 Inspiring stories about life and perseverance.</li>
+
+<li>🎵 Relaxing melodies that help me unwind.</li>
+
+<li>🎵 Songs about family, love, and friendship.</li>
+
+<li>🎵 Motivates me to work hard and stay humble.</li>
+
+<li>🎵 Brings comfort during difficult times.</li>
+
+<li>🎵 Creates a peaceful and positive atmosphere.</li>
+
+<li>🎵 Reminds me to appreciate life's simple moments.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ========= CONTINUE TO PART 3 ========= -->
+<!-- Igorot Songs + Quote + Footer -->
+<!-- ===================================================== -->
+<!-- IGOROT SONGS -->
+<!-- ===================================================== -->
+
+<section id="igorot">
+
+<h1 class="title">
+
+🏔️ Why I Love Igorot Songs
+
+</h1>
+
+<div class="card">
+
+<h2 style="color:#FFD700;margin-bottom:20px;">
+
+Music That Connects Me To My Roots
+
+</h2>
+
+<p style="font-size:18px;line-height:2;text-align:justify;">
+
+Igorot songs have a very special place in my heart because they remind me of my culture, traditions, and identity as a Cordilleran. Every song reflects the rich history, values, and way of life of the Igorot people. Whenever I listen to these songs, I feel proud of my heritage and thankful for the traditions passed down by our ancestors.
+
+<br><br>
+
+The melodies are peaceful, meaningful, and inspiring. They remind me to respect my elders, value unity within the community, appreciate nature, and continue preserving the culture of the Cordilleras. Listening to Igorot music gives me comfort, pride, and a deeper appreciation of where I come from.
+
+</p>
+
+<h3 style="color:#FFD700;margin-top:30px;margin-bottom:15px;">
+
+Reasons Why I Love Igorot Songs
+
+</h3>
+
+<ul style="font-size:18px;line-height:2;padding-left:25px;">
+
+<li>🏔️ They remind me of my Igorot heritage.</li>
+
+<li>🎵 They preserve our culture and traditions.</li>
+
+<li>❤️ They make me proud of my identity.</li>
+
+<li>🌲 They reflect the beauty of the Cordillera mountains.</li>
+
+<li>🤝 They teach respect, unity, and humility.</li>
+
+<li>🏡 They remind me of my home and community.</li>
+
+<li>✨ They inspire me to preserve our culture for future generations.</li>
+
+<li>😊 They bring peace, happiness, and comfort whenever I listen to them.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- FAVORITE QUOTE -->
+<!-- ===================================================== -->
+
+<section>
+
+<div class="card" style="text-align:center;">
+
+<h2 style="color:#FFD700;font-size:40px;">
+
+🎶 Music Is Life
+
+</h2>
+
+<p style="font-size:24px;line-height:2;font-style:italic;margin-top:25px;">
+
+"Music reminds me of who I am, where I came from, and who I strive to become. Whether it's the heartfelt stories of Country music or the cultural pride found in Igorot songs, every melody inspires me to move forward with humility, courage, and gratitude."
+
+</p>
+
+</div>
+
+
+<section>
+
+<h1 class="title">
+
+
+<!-- ===================================================== -->
+<!-- FOOTER -->
+<!-- ===================================================== -->
+
+<footer style="background:#0d0d0d;padding:60px 8%;text-align:center;margin-top:80px;">
+
+<h2 style="color:#FFD700;font-size:36px;margin-bottom:15px;">
+
+Thank You For Visiting
+
+</h2>
+
+<p style="font-size:18px;line-height:2;color:#ddd;max-width:900px;margin:auto;">
+
+Music is more than entertainment—it is a part of my life that helps me express my emotions, stay motivated, and remain connected to my culture and values. Whether I am listening to Country songs or Igorot songs, every melody reminds me to appreciate life, remain humble, and always be proud of where I came from.
+
+</p>
+
+<br><br>
+
+<a href="index.html"
+
+style="display:inline-block;
+padding:15px 35px;
+background:#FFD700;
+color:#111;
+text-decoration:none;
+font-weight:bold;
+border-radius:50px;
+font-size:18px;">
+
+⬅ Return to Home
+
+</a>
+
+<p style="margin-top:35px;color:#999;font-size:16px;">
+
+© 2026 Kierulf F. Dontogan • All Rights Reserved
+
+</p>
+
+</footer>
+
+</body>
+</html>
+
+<!-- IMAGE MODAL -->
+
+<div class="modal" id="modal">
+
+<span class="close"
+onclick="closeModal()">
+
+&times;
+
+</span>
+
+<img id="modalImg">
+
+</div>
+
+<script>
+
+function openModal(src){
+
+document.getElementById("modal").style.display="flex";
+document.getElementById("modalImg").src=src;
+
+}
+
+function closeModal(){
+
+document.getElementById("modal").style.display="none";
+
+}
+
+window.onclick=function(e){
+
+const modal=document.getElementById("modal");
+
+if(e.target==modal){
+
+modal.style.display="none";
+
+}
+
+}
+
+</script>
+
+<!-- CONTINUE TO PART 2 -->
+<!-- My Music Taste + Country Songs -->
+
+</body>
+</html>

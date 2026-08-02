@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Hobbies | Kierulf F. Dontogan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:
+linear-gradient(rgba(0,0,0,.80),rgba(0,0,0,.85)),
+url("CP.jpg");
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+
+color:white;
+
+}
+
+/* NAVIGATION */
+
+nav{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.65);
+backdrop-filter:blur(10px);
+z-index:999;
+
+}
+
+.logo{
+
+font-size:28px;
+font-weight:700;
+color:#FFD700;
+letter-spacing:2px;
+
+}
+
+nav ul{
+
+display:flex;
+gap:25px;
+list-style:none;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.35s;
+
+}
+
+nav ul li a:hover{
+
+color:#FFD700;
+
+}
+
+.home-btn{
+
+background:#FFD700;
+padding:10px 22px;
+border-radius:40px;
+color:black;
+text-decoration:none;
+font-weight:bold;
+transition:.4s;
+
+}
+
+.home-btn:hover{
+
+transform:translateY(-4px);
+
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:72px;
+color:#FFD700;
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:22px;
+max-width:850px;
+margin:auto;
+line-height:1.8;
+
+}
+
+.hero span{
+
+color:#FFD700;
+
+}
+
+/* SECTIONS */
+
+section{
+
+padding:100px 8%;
+
+}
+
+.title{
+
+font-size:48px;
+text-align:center;
+color:#FFD700;
+margin-bottom:60px;
+
+}
+
+/* GLASS CARD */
+
+.card{
+
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+border-radius:25px;
+padding:40px;
+box-shadow:0 15px 40px rgba(0,0,0,.4);
+
+}
+
+/* IMAGE GALLERY */
+
+.gallery{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-bottom:40px;
+
+}
+
+.gallery img{
+
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:18px;
+cursor:pointer;
+transition:.45s;
+border:4px solid transparent;
+
+}
+
+.gallery img:hover{
+
+transform:scale(1.05);
+border-color:#FFD700;
+box-shadow:0 0 30px rgba(255,215,0,.5);
+
+}
+
+/* TEXT */
+
+.card h2{
+
+font-size:36px;
+color:#FFD700;
+margin-bottom:20px;
+
+}
+
+.card p{
+
+font-size:18px;
+line-height:2;
+
+}
+
+.card ul{
+
+margin-top:25px;
+padding-left:25px;
+
+}
+
+.card ul li{
+
+margin-bottom:15px;
+font-size:18px;
+
+}
+
+/* IMAGE ZOOM */
+
+.modal{
+
+display:none;
+position:fixed;
+z-index:99999;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.95);
+
+justify-content:center;
+align-items:center;
+
+}
+
+.modal img{
+
+max-width:90%;
+max-height:90%;
+border-radius:15px;
+
+animation:zoom .3s ease;
+
+}
+
+@keyframes zoom{
+
+from{
+
+transform:scale(.5);
+
+}
+
+to{
+
+transform:scale(1);
+
+}
+
+}
+
+.close{
+
+position:absolute;
+top:30px;
+right:45px;
+font-size:45px;
+cursor:pointer;
+color:white;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.title{
+
+font-size:34px;
+
+}
+
+.card{
+
+padding:25px;
+
+}
+
+.gallery img{
+
+height:250px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+KFD
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="#volleyball">Volleyball</a></li>
+
+<li><a href="#billiards">Billiards</a></li>
+
+<li><a href="#basketball">Basketball</a></li>
+
+<li><a href="#motorcycle">Motorcycles</a></li>
+
+<li><a href="#cars">Driving</a></li>
+
+</ul>
+
+<a href="index.html" class="home-btn">
+
+⬅ Back Home
+
+</a>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<h1>
+
+MY HOBBIES
+
+</h1>
+
+<p>
+
+My hobbies are more than just activities—they help me stay active, build discipline, improve my skills, and create unforgettable memories. Whether I'm playing sports, riding my motorcycle, or driving my car, every experience teaches me valuable lessons and brings happiness to my life.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- VOLLEYBALL -->
+
+<section id="volleyball">
+
+<h1 class="title">
+
+🏐 Volleyball
+
+</h1>
+
+<div class="card">
+
+<div class="gallery">
+
+<img src="VP.jpg" alt="Volleyball 1" onclick="openModal(this.src)">
+
+<img src="VVP.jpg" alt="Volleyball 2" onclick="openModal(this.src)">
+
+</div>
+
+<h2>
+
+Why I Love Playing Volleyball
+
+</h2>
+
+<p>
+
+Volleyball is one of my favorite sports because it teaches me discipline, teamwork, communication, and perseverance. Every game challenges me to think quickly, trust my teammates, and continuously improve my skills. Whether I win or lose, I always learn something valuable that helps me become a better player and a better person.
+
+</p>
+
+<ul>
+
+<li>🏐 Improves my teamwork and communication skills.</li>
+
+<li>🏐 Keeps me physically active and healthy.</li>
+
+<li>🏐 Develops discipline, patience, and determination.</li>
+
+<li>🏐 Helps me build confidence during competitions.</li>
+
+<li>🏐 Creates unforgettable memories with teammates and friends.</li>
+
+<li>🏐 Teaches me to stay positive and never give up.</li>
+
+</ul>
+
+</div>
+
+</section>
+<!-- ===================================================== -->
+<!-- BILLIARDS -->
+<!-- ===================================================== -->
+
+<section id="billiards">
+
+<h1 class="title">
+
+🎱 Billiards
+
+</h1>
+
+<div class="card">
+
+<div class="gallery">
+
+<img src="BP.jpg" alt="Billiards 1" onclick="openModal(this.src)">
+
+<img src="BBP.jpg" alt="Billiards 2" onclick="openModal(this.src)">
+
+<img src="BBPP.jpg" alt="Billiards 3" onclick="openModal(this.src)">
+
+</div>
+
+<h2>
+
+Why I Love Playing Billiards
+
+</h2>
+
+<p>
+
+Billiards is one of my favorite hobbies because it challenges both my mind and my patience. Every game requires concentration, precision, and strategy. It teaches me to stay calm under pressure, think ahead before making every shot, and remain focused until the game is finished. Whether I'm playing with friends or practicing alone, billiards helps me improve my discipline while enjoying every moment.
+
+</p>
+
+<ul>
+
+<li>🎱 Improves my focus and concentration.</li>
+
+<li>🎱 Teaches patience and self-control.</li>
+
+<li>🎱 Develops strategic thinking before every shot.</li>
+
+<li>🎱 Sharpens my hand-eye coordination.</li>
+
+<li>🎱 Allows me to bond with friends and family.</li>
+
+<li>🎱 Gives me confidence as I improve my skills.</li>
+
+<li>🎱 Helps me relax and relieve stress after a busy day.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- BASKETBALL -->
+<!-- ===================================================== -->
+
+<section id="basketball">
+
+<h1 class="title">
+
+🏀 Basketball
+
+</h1>
+
+<div class="card">
+
+<div class="gallery">
+
+<img src="Basketball 1.jpg" alt="Basketball" onclick="openModal(this.src)">
+
+<img src="Basketball 2.jpg" alt="Basketball" onclick="openModal(this.src)">
+
+<img src="Basketball 3.jpg" alt="Basketball" onclick="openModal(this.src)">
+
+</div>
+
+<h2>
+
+Why I Love Playing Basketball
+
+</h2>
+
+<p>
+
+Basketball has always been one of my favorite sports because it keeps me active, healthy, and motivated. Every game teaches me discipline, teamwork, leadership, and determination. Playing basketball has helped me become more confident, physically fit, and mentally strong. I enjoy the excitement of every match, the challenge of improving my skills, and the friendships that are built on and off the court.
+
+</p>
+
+<ul>
+
+<li>🏀 Keeps my body healthy and physically fit.</li>
+
+<li>🏀 Improves teamwork and communication.</li>
+
+<li>🏀 Builds confidence through competition.</li>
+
+<li>🏀 Develops leadership and responsibility.</li>
+
+<li>🏀 Increases speed, agility, and endurance.</li>
+
+<li>🏀 Teaches discipline, sportsmanship, and respect.</li>
+
+<li>🏀 Creates unforgettable memories with teammates and friends.</li>
+
+<li>🏀 Inspires me to work hard and never give up.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ========= CONTINUE WITH PART 3 ========= -->
+<!-- Riding Motorcycles + Driving Cars + Footer -->
+
+<!-- Image Modal -->
+
+<div class="modal" id="modal">
+
+<span class="close" onclick="closeModal()">&times;</span>
+
+<img id="modalImg">
+
+</div>
+
+<script>
+
+function openModal(src){
+
+document.getElementById("modal").style.display="flex";
+document.getElementById("modalImg").src=src;
+
+}
+
+function closeModal(){
+
+document.getElementById("modal").style.display="none";
+
+}
+
+window.onclick=function(e){
+
+const modal=document.getElementById("modal");
+
+if(e.target==modal){
+
+modal.style.display="none";
+
+}
+
+}
+
+</script>
+
+<!-- ========= CONTINUE WITH PART 2 ========= -->
+<!-- BILLIARDS + BASKETBALL -->
+<!-- ===================================================== -->
+<!-- RIDING MOTORCYCLES -->
+<!-- ===================================================== -->
+
+<section id="motorcycle">
+
+<h1 class="title">
+
+🏍 Riding Motorcycles
+
+</h1>
+
+<div class="card">
+
+<div class="gallery">
+
+<img src="Motor 1.jpg" alt="Motorcycle" onclick="openModal(this.src)">
+
+<img src="Motor 2.jpg" alt="Motorcycle" onclick="openModal(this.src)">
+
+<img src="Motor 3.jpg" alt="Motorcycle" onclick="openModal(this.src)">
+
+</div>
+
+<h2>
+
+Why I Love Riding Motorcycles
+
+</h2>
+
+<p>
+
+Riding a motorcycle is one of my greatest passions because it gives me a sense of freedom and adventure. Every ride allows me to explore new places, appreciate beautiful scenery, and enjoy peaceful moments on the road. It also teaches me responsibility, discipline, and the importance of following traffic rules to ensure safety. Riding helps me clear my mind, reduce stress, and enjoy life's simple journeys.
+
+</p>
+
+<ul>
+
+<li>🏍 Gives me freedom and adventure.</li>
+
+<li>🏍 Helps me discover beautiful places.</li>
+
+<li>🏍 Relieves stress and clears my mind.</li>
+
+<li>🏍 Improves my confidence and riding skills.</li>
+
+<li>🏍 Teaches responsibility and road discipline.</li>
+
+<li>🏍 Makes every journey enjoyable and memorable.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- DRIVING MY CAR -->
+<!-- ===================================================== -->
+
+<section id="cars">
+
+<h1 class="title">
+
+🚗 Driving My Car
+
+</h1>
+
+<div class="card">
+
+<div class="gallery">
+
+<img src="CR 11.jpg" alt="Driving Car" onclick="openModal(this.src)">
+
+</div>
+
+<h2>
+
+Why I Love Driving Cars
+
+</h2>
+
+<p>
+
+Driving my car gives me a feeling of independence and responsibility. I enjoy every road trip because it allows me to travel comfortably, visit new places, and spend quality time with my family and friends. Driving also teaches me patience, awareness, and discipline while making safe decisions on the road. Every drive reminds me that every destination begins with one careful step behind the wheel.
+
+</p>
+
+<ul>
+
+<li>🚗 Gives me independence and confidence.</li>
+
+<li>🚗 Makes traveling comfortable and enjoyable.</li>
+
+<li>🚗 Allows me to explore different places.</li>
+
+<li>🚗 Teaches patience and responsibility.</li>
+
+<li>🚗 Improves my awareness and decision-making.</li>
+
+<li>🚗 Creates unforgettable memories with family and friends.</li>
+
+<li>🚗 Encourages safe and responsible driving.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- FOOTER -->
+<!-- ===================================================== -->
+
+<footer style="background:#0d0d0d;padding:50px 8%;text-align:center;margin-top:80px;">
+
+<h2 style="color:#FFD700;font-size:35px;margin-bottom:15px;">
+
+Thank You For Visiting
+
+</h2>
+
+<p style="font-size:18px;line-height:1.8;color:#ddd;max-width:800px;margin:auto;">
+
+These hobbies are an important part of my life because they help me become a better person physically, mentally, and emotionally. Every experience teaches me valuable lessons about discipline, teamwork, patience, responsibility, and perseverance. I will continue enjoying these hobbies while striving to become the best version of myself.
+
+</p>
+
+<br>
+
+<a href="index.html"
+style="display:inline-block;
+padding:15px 35px;
+background:#FFD700;
+color:#111;
+font-weight:bold;
+text-decoration:none;
+border-radius:50px;
+transition:.4s;">
+
+⬅ Return to Home
+
+</a>
+
+<p style="margin-top:35px;color:#999;">
+
+© 2026 Kierulf F. Dontogan • All Rights Reserved
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
+</body>
+</html>
